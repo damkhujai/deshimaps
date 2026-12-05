@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { Gavel, LogIn, LogOut, Menu, ShieldCheck, Trophy } from "lucide-react";
+import { Gavel, LogIn, LogOut, Menu, PlusCircle, ShieldCheck, Trophy } from "lucide-react";
 import { LoginModal } from "@/components/FakeLogin";
 import Bi from "@/components/Bi";
 import { adminLogout, useIsAdmin } from "@/lib/adminAuth";
@@ -37,6 +37,7 @@ export default function SiteMenu() {
         <div className="acct-menu" role="menu">
           <button type="button" role="menuitem" onClick={() => { setOpen(false); setLoginOpen(true); }}><LogIn size={15} /> <Bi bn="লগইন" en="Log in" /></button>
           <Link role="menuitem" href="/" onClick={() => setOpen(false)}><Bi bn="ম্যাপ" en="Map" /></Link>
+          <Link role="menuitem" href="/add-stall" onClick={() => setOpen(false)}><PlusCircle size={15} /> <Bi bn="স্টল যোগ করুন" en="Add a stall" /></Link>
           <Link role="menuitem" href="/leaderboard" onClick={() => setOpen(false)}><Trophy size={15} /> <Bi bn="লিডারবোর্ড" en="Leaderboard" /></Link>
           <Link role="menuitem" href="/bidding" onClick={() => setOpen(false)}><Gavel size={15} /> <Bi bn="বিজ্ঞাপন বিড" en="Ad bidding" /></Link>
           {nav.map((p) => <Link key={p.id} role="menuitem" href={`/p/${p.slug}`} onClick={() => setOpen(false)}>{p.title}</Link>)}

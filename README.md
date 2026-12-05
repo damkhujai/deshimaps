@@ -23,6 +23,10 @@ Open http://localhost:3000. The admin portal is at `/admin` (default password `d
 | `NEXT_PUBLIC_GOOGLE_EMBED_KEY` | Optional Google Maps Embed key (works without one) |
 | `NEXT_PUBLIC_ADMIN_PASSWORD` | Password for `/admin` (default `deshimaps`) |
 
+## Adding a stall (public)
+
+Anyone can add a stall from **Menu → Add a stall** (`/add-stall`). They pick a type, an area (or use their location) and optionally enter their name to earn leaderboard points. With no database, the stall is saved in that visitor's browser; it only reaches everyone once the admin publishes `site.json`.
+
 ## What the admin portal does (`/admin`)
 
 - **Fake data** — add 5 / 10 / any number of fake shops, fake member contributions (members add shops, write reviews, give ratings and move the leaderboard) and fake reviews, in one click. "Remove all fake data" clears them.
