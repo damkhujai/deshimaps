@@ -9,12 +9,12 @@ A Bangla + English map of street food, thrifting shops and everyday places in Ba
 
 | | |
 | --- | --- |
-| **Team name** | [YOUR TEAM NAME] |
-| **Team members** | [Name — University — GitHub @handle] <br> [Name — University — GitHub @handle] <br> [add up to 4] |
-| **Category** | Daily Goods (FMCG) and Retail *(confirm: matches your registered category)* |
+| **Team name** | NO CONTEXT |
+| **Team members** | SHIFAT RAHMAN ANIK - UNIVERSITY OF DHAKA <br> MD. TAHSAN MASUD - NORTH SOUTH UNIVERISTY <br> MUSAB ABDULLAH - UNIVERSITY OF DHAKA |
+| **Category** | FINTECH |
 | **UN SDG target** | [Target 8.3 — promote policies that support productive activities, decent job creation and growth of micro-, small- and medium-sized enterprises. Replace with the exact target you named in your pitch deck.] |
 | **Live prototype** | https://deshimaps.vercel.app |
-| **Pitch deck / Video** | [Google Drive link] / [YouTube link] |
+| **Pitch deck / Video** | [(https://youtu.be/-3pzYGD0gK0)]
 
 ### The problem
 
